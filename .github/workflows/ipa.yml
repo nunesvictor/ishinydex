@@ -9,7 +9,11 @@
 # (Actions → iOS (.ipa) → Run workflow), gera de novo o .ipa de uma tag já
 # publicada.
 #
-# O app nativo baixa o catálogo do próprio GitHub Pages. O sync do Dropbox
+# O catálogo e os golpes vão dentro do app (frontend#440): o passo
+# "Catálogo embarcado" baixa os da versão em catalog.version para os assets
+# do frontend e liga o EMBEDDED_CATALOG. Uma tag anterior ao #440 (sem a
+# pasta assets/catalog/ no pubspec) sai como antes, baixando o catálogo do
+# próprio GitHub Pages pelo CATALOG_URL, que fica por isso. O sync do Dropbox
 # usa a mesma App key do Pages (a variável DROPBOX_APP_KEY); no nativo, o
 # login termina colando o código que o Dropbox mostra (frontend#420).
 name: iOS (.ipa)
@@ -52,6 +56,27 @@ jobs:
           channel: stable
           cache: true
 
+      # Como no tool/build_pages.sh: o catalog.json da release do backend em
+      # catalog.version e o arquivo dos golpes (o movesFile dele). Um
+      # download que falha derruba o build: nada de .ipa sem catálogo.
+      - name: Catálogo embarcado
+        run: |
+          if ! grep -q 'assets/catalog/' frontend/pubspec.yaml; then
+            echo "Frontend sem o catálogo embarcado (antes do #440): baixa do Pages."
+            echo "EMBEDDED_CATALOG=false" >> "$GITHUB_ENV"
+            exit 0
+          fi
+          version="$(tr -d '[:space:]' < catalog.version)"
+          base="https://github.com/nunesvictor/ishinydex-backend/releases/download/$version"
+          dir=frontend/assets/catalog
+          curl -fsSL -o "$dir/catalog.json" "$base/catalog.json"
+          moves="$(python3 -c 'import json, sys; print(json.load(open(sys.argv[1])).get("movesFile") or "")' "$dir/catalog.json")"
+          if [[ -n "$moves" ]]; then
+            curl -fsSL -o "$dir/$moves" "$base/$moves"
+          fi
+          ls -l "$dir"
+          echo "EMBEDDED_CATALOG=true" >> "$GITHUB_ENV"
+
       - name: Build
         working-directory: frontend
         env:
@@ -64,8 +89,18 @@ jobs:
           flutter build ios --release --no-codesign \
             --dart-define=LOCAL_DATA=true \
             --dart-define=CATALOG_URL="$CATALOG_URL" \
+            --dart-define=EMBEDDED_CATALOG="$EMBEDDED_CATALOG" \
             --dart-define=APP_VERSION="$TAG" \
             --dart-define=DROPBOX_APP_KEY="${DROPBOX_APP_KEY:-}"
+
+      # Confere que os arquivos entraram no app (os assets do Flutter ficam
+      # no App.framework).
+      - name: Conferir o catálogo no app
+        if: env.EMBEDDED_CATALOG == 'true'
+        run: |
+          assets=frontend/build/ios/iphoneos/Runner.app/Frameworks/App.framework/flutter_assets/assets/catalog
+          ls -l "$assets"
+          test -s "$assets/catalog.json"
 
       # Um .ipa é só um zip com o Runner.app dentro de uma pasta Payload/.
       - name: Empacotar .ipa
