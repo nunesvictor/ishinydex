@@ -67,12 +67,19 @@ jobs:
           version=$(git describe --tags)
           tool/build_pages.sh "$version" "/${{ github.event.repository.name }}/" _site
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      # Versões novas (#302): o deploy-pages@v4 passou a falhar com "Found 0
+      # artifact(s)" num repositório irmão, com o artefato existindo.
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+          # Desde a v4, arquivos com ponto no começo ficam de fora por padrão.
+          # O site tem um: o .gitkeep de assets/catalog/ (frontend#440), que
+          # está no manifesto de assets. Sem ele, o aquecimento offline
+          # (precacheAssets, frontend#337) para no 404 e não guarda o resto.
+          include-hidden-files: true
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
       # O deploy pode ficar verde sem trocar o site (#115). Confere se o
       # sw.js publicado é o deste build (o hash do build vai nele). Repete
