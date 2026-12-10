@@ -17,7 +17,7 @@ As ideias ainda sem versão ficam no [backlog](backlog.md), de onde escolhemos o
 
 | Versão | Status | Plano |
 | --- | --- | --- |
-| v2.28.0 | lançado em 2026-11-29 (app nativo: catálogo e golpes embarcados no `.ipa`, a aba Times sem download; sprites que falharam tentam de novo ao voltar ao app), aguardando o teste no iPhone | [v2.28.0.md](v2.28.0.md) |
+| v2.28.0 | lançado em 2026-11-29 (app nativo: catálogo e golpes embarcados no `.ipa`, a aba Times sem download; sprites que falharam tentam de novo ao voltar ao app), confirmado no iPhone em 2026-12-10 | [v2.28.0.md](v2.28.0.md) |
 | v2.27.2 | lançado em 2026-11-27 (a Pokébola do sprite que não carregou também aparece nas casas registradas), confirmado no iPhone | [v2.27.2.md](v2.27.2.md) |
 | v2.27.1 | lançado em 2026-11-27 (sprites do app nativo que falharam sem internet tentam de novo; Pokébola enquanto carregam), confirmado no iPhone | [v2.27.1.md](v2.27.1.md) |
 | v2.27.0 | lançado em 2026-11-27 (app nativo: o catálogo guardado no aparelho para abrir sem internet, o Compartilhar do card, os links externos e o pré-carregamento das boxes vizinhas mais rápido); compartilhar e links confirmados no iPhone | [v2.27.0.md](v2.27.0.md) |
