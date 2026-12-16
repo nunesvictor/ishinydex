@@ -21,6 +21,12 @@ CROPS = {
     "readme-team": (0, 1330),
     "readme-synergy": (0, 1440),
 }
+# Faixas vazias tiradas do meio do print, em pixels do print: (início, fim).
+# No dex, a box fica centrada na altura da tela, e sobra um vão entre o topo e
+# a grade, que no README parece um buraco.
+CUTS = {
+    "readme-dex": (200, 414),
+}
 HERO = ["readme-dex", "readme-compare", "readme-synergy"]
 CARD_WIDTH = 520  # o README mostra com 260 (2x)
 
@@ -38,8 +44,19 @@ def rounded(im: Image.Image, radius: int, border: bool) -> Image.Image:
     return im
 
 
-def card(path: str, top: int, bottom: int) -> Image.Image:
+def cut(im: Image.Image, start: int, end: int) -> Image.Image:
+    """Tira as linhas de [start] a [end] e junta o que fica acima e abaixo."""
+    out = Image.new(im.mode, (im.width, im.height - (end - start)))
+    out.paste(im.crop((0, 0, im.width, start)), (0, 0))
+    out.paste(im.crop((0, end, im.width, im.height)), (0, start))
+    return out
+
+
+def card(path: str, top: int, bottom: int, name: str = "") -> Image.Image:
     im = Image.open(path)
+    if name in CUTS:
+        im = cut(im, *CUTS[name])
+        bottom -= CUTS[name][1] - CUTS[name][0]
     im = im.crop((0, top, im.width, bottom))
     height = round(im.height * CARD_WIDTH / im.width)
     im = im.resize((CARD_WIDTH, height), Image.LANCZOS)
@@ -74,7 +91,7 @@ def hero(paths: list[str]) -> Image.Image:
 def main(src: str, dst: str) -> None:
     for suffix in ("", "-E"):
         for name, (top, bottom) in CROPS.items():
-            card(f"{src}/{name}{suffix}.png", top, bottom).save(
+            card(f"{src}/{name}{suffix}.png", top, bottom, name).save(
                 f"{dst}/{name}{suffix}.webp", "WEBP", quality=84, method=6
             )
         hero([f"{src}/{n}{suffix}.png" for n in HERO]).save(
