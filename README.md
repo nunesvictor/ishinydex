@@ -31,7 +31,9 @@ data, so you can look around before registering anything.
 
 ### Your dex, box by box
 
-<img align="right" width="260" src="docs/screenshots/readme-dex-E.webp" alt="A HOME box of the shiny dex: owned slots in full color, missing ones faded">
+<p align="center">
+  <img width="280" src="docs/screenshots/readme-dex-E.webp" alt="A HOME box of the shiny dex: owned slots in full color, missing ones faded">
+</p>
 
 Pick a set of forms (the full one with every regional and alternate form,
 or a lighter one), regular or shiny, and the app places them in 30-slot
@@ -42,13 +44,15 @@ shows per box and per generation, and **Highlight missing** takes you straight
 to the gaps.
 
 Tap a slot for the form's sheet: base stats, type matchups, the evolution
-line with how each step evolves, and the games where it appears.
-
-<br clear="right">
+line with how each step evolves, and the games where it appears. The
+**Recent additions** in the dex menu list what you deposited last, newest
+first.
 
 ### Hunts that keep count
 
-<img align="left" width="260" src="docs/screenshots/readme-hunts-E.webp" alt="Two hunts in progress, Zapdos and Phione, with the counter, the method and the odds">
+<p align="center">
+  <img width="280" src="docs/screenshots/readme-hunts-E.webp" alt="Two hunts in progress, Zapdos and Phione, with the counter, the method and the odds">
+</p>
 
 Start a hunt from anything still missing in your shiny dex, or from scratch.
 You don't need a dex to hunt.
@@ -61,11 +65,11 @@ losing a count.
 When the shiny shows up, tap **Found it!**: the specimen comes pre-filled,
 and you get a hunt card to share.
 
-<br clear="left">
-
 ### Is it really shiny?
 
-<img align="right" width="260" src="docs/screenshots/readme-compare-E.webp" alt="The Difference mode on Zapdos: the pink areas are the only parts that change, and the main colors are almost the same">
+<p align="center">
+  <img width="280" src="docs/screenshots/readme-compare-E.webp" alt="The Difference mode on Zapdos: the pink areas are the only parts that change, and the main colors are almost the same">
+</p>
 
 Some shinies are almost identical to the regular form. Tap a hunt's sprite
 to see both side by side, or hold your finger on the shiny to swap it for
@@ -76,11 +80,11 @@ two images pixel by pixel, paints in pink what actually changes and lists
 the main colors before and after. On Zapdos, only 6% of the image really
 changes: the eyes.
 
-<br clear="right">
-
 ### Every move, in every game
 
-<img align="left" width="260" src="docs/screenshots/readme-moves-E.webp" alt="Bulbasaur's moves in Scarlet / Violet, by level, with power, accuracy and PP">
+<p align="center">
+  <img width="280" src="docs/screenshots/readme-moves-E.webp" alt="Bulbasaur's moves in Scarlet / Violet, by level, with power, accuracy and PP">
+</p>
 
 See what each form learns in each game, by level, TM, egg or tutor, with
 power, accuracy and PP as they were in that game.
@@ -88,11 +92,11 @@ power, accuracy and PP as they were in that game.
 Search every move by type, category and target, and see who learns it. Add
 several forms to find the moves they all learn.
 
-<br clear="left">
-
 ### Teams that are legal in your game
 
-<img align="right" width="260" src="docs/screenshots/readme-team-E.webp" alt="A Scarlet / Violet team with each member's Tera, item, ability and moves, and the synergy score">
+<p align="center">
+  <img width="280" src="docs/screenshots/readme-team-E.webp" alt="A Scarlet / Violet team with each member's Tera, item, ability and moves, and the synergy score">
+</p>
 
 Build teams of up to six for the game you play, from Ruby / Sapphire to
 Scarlet / Violet, Legends: Z-A included. Only the forms, moves, abilities and
@@ -102,11 +106,11 @@ Set the nature, Tera, EVs and IVs, and the stats are calculated at the
 team's level. Link a member to a specimen you own, and export the team to
 Showdown in one tap.
 
-<br clear="right">
-
 ### How good is your team?
 
-<img align="left" width="260" src="docs/screenshots/readme-synergy-E.webp" alt="The synergy of a Scarlet / Violet team: score 85, with each point lost explained">
+<p align="center">
+  <img width="280" src="docs/screenshots/readme-synergy-E.webp" alt="The synergy of a Scarlet / Violet team: score 85, with each point lost explained">
+</p>
 
 **Synergy** scores the team from 0 to 100, split into defense, attack and
 balance, and explains every point it loses: a weakness several members
@@ -116,8 +120,6 @@ It shows what each member's Tera would change, and it suggests fixes: moves
 your team already learns, and forms that close the gaps, starting with the
 ones you own.
 
-<br clear="left">
-
 ### And also
 
 - **Specimens:** an inventory of everything you own, with filters (rarity,
@@ -125,8 +127,11 @@ ones you own.
   **Away from HOME**.
 - **Trainers and saves:** your OTs and the saves of each game. They tell
   where each form can be hunted and which methods apply.
-- **Shiny locks:** forms with no shiny, or distribution only, are marked.
-  You can add your own.
+- **Pokédex:** every species, national, by generation or by each game's
+  dex, with filters by type and by what you're missing. A species' page shows
+  all its forms and which ones you've registered.
+- **Shiny locks:** forms with no shiny, or distribution only, are marked,
+  and a locked form can't be registered as shiny. You can add your own.
 
 <sub>The screenshots use made-up sample data.</sub>
 
@@ -150,7 +155,8 @@ installed app keeps its data apart from Safari.
 address bar.
 
 When a new version is out, the app offers a **Reload** button. The language
-follows your device; change it in **Settings → Language**.
+follows your device; change it in **Settings → Language** (on a phone,
+Settings is the gear at the top).
 
 ## Your data stays yours
 
