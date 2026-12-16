@@ -31,7 +31,9 @@ dados de exemplo, para você conhecer o app antes de cadastrar qualquer coisa.
 
 ### Seu dex, box por box
 
-<img align="right" width="260" src="docs/screenshots/readme-dex.webp" alt="Uma box do HOME no shiny dex: o que você tem em cores, o que falta apagado">
+<p align="center">
+  <img width="280" src="docs/screenshots/readme-dex.webp" alt="Uma box do HOME no shiny dex: o que você tem em cores, o que falta apagado">
+</p>
 
 Escolha um conjunto de formas (o completo, com todas as formas regionais e
 alternativas, ou um mais enxuto), normal ou shiny, e o app as distribui em
@@ -43,13 +45,14 @@ buracos.
 
 Toque num slot para ver a ficha da forma: os status, as forças e fraquezas
 pelos tipos, a linha evolutiva com o método de cada evolução e os jogos em
-que ela aparece.
-
-<br clear="right">
+que ela aparece. As **Últimas adições**, no menu do dex, mostram o que você
+depositou por último, do mais recente para o mais antigo.
 
 ### Caçadas que contam por você
 
-<img align="left" width="260" src="docs/screenshots/readme-hunts.webp" alt="Duas caçadas em andamento, Zapdos e Phione, com o contador, o método e as odds">
+<p align="center">
+  <img width="280" src="docs/screenshots/readme-hunts.webp" alt="Duas caçadas em andamento, Zapdos e Phione, com o contador, o método e as odds">
+</p>
 
 Comece uma caçada a partir do que falta no seu shiny dex, ou do zero. Não
 precisa ter um dex para caçar.
@@ -61,11 +64,11 @@ você teve até agora. Pause, troque de caçada e volte sem perder a contagem.
 Quando o shiny aparecer, toque em **Encontrei!**: o espécime já sai
 preenchido, e você ganha um card da caçada para compartilhar.
 
-<br clear="left">
-
 ### É shiny mesmo?
 
-<img align="right" width="260" src="docs/screenshots/readme-compare.webp" alt="O modo Diferença no Zapdos: as partes em rosa são as únicas que mudam, e as cores principais são quase iguais">
+<p align="center">
+  <img width="280" src="docs/screenshots/readme-compare.webp" alt="O modo Diferença no Zapdos: as partes em rosa são as únicas que mudam, e as cores principais são quase iguais">
+</p>
 
 Alguns shinies são quase iguais à forma normal. Toque no sprite de uma
 caçada para ver os dois lado a lado, ou segure o dedo no shiny para trocá-lo
@@ -76,11 +79,11 @@ imagens pixel a pixel, pinta de rosa o que muda de verdade e mostra as
 cores principais, antes e depois. No Zapdos, só 6% da imagem muda de fato:
 os olhos.
 
-<br clear="right">
-
 ### Todos os golpes, em todos os jogos
 
-<img align="left" width="260" src="docs/screenshots/readme-moves.webp" alt="Os golpes do Bulbasaur em Scarlet / Violet, por nível, com poder, precisão e PP">
+<p align="center">
+  <img width="280" src="docs/screenshots/readme-moves.webp" alt="Os golpes do Bulbasaur em Scarlet / Violet, por nível, com poder, precisão e PP">
+</p>
 
 Veja o que cada forma aprende em cada jogo, por nível, TM, ovo ou tutor,
 com o poder, a precisão e o PP daquele jogo.
@@ -88,11 +91,11 @@ com o poder, a precisão e o PP daquele jogo.
 Busque qualquer golpe por tipo, categoria e alvo, e veja quem aprende.
 Junte várias formas para achar os golpes que todas aprendem.
 
-<br clear="left">
-
 ### Times que valem no seu jogo
 
-<img align="right" width="260" src="docs/screenshots/readme-team.webp" alt="Um time de Scarlet / Violet com o Tera, o item, a habilidade e os golpes de cada membro, e a nota da sinergia">
+<p align="center">
+  <img width="280" src="docs/screenshots/readme-team.webp" alt="Um time de Scarlet / Violet com o Tera, o item, a habilidade e os golpes de cada membro, e a nota da sinergia">
+</p>
 
 Monte times de até seis para o jogo que você joga, do Ruby / Sapphire ao
 Scarlet / Violet, Legends: Z-A incluído. Só aparecem as formas, os golpes,
@@ -102,11 +105,11 @@ Escolha a natureza, o Tera, os EVs e os IVs, e os stats saem calculados no
 nível do time. Ligue um membro a um espécime seu e exporte o time para o
 Showdown com um toque.
 
-<br clear="right">
-
 ### Seu time é bom?
 
-<img align="left" width="260" src="docs/screenshots/readme-synergy.webp" alt="A sinergia de um time de Scarlet / Violet: nota 85, com cada ponto perdido explicado">
+<p align="center">
+  <img width="280" src="docs/screenshots/readme-synergy.webp" alt="A sinergia de um time de Scarlet / Violet: nota 85, com cada ponto perdido explicado">
+</p>
 
 A **Sinergia** dá ao time uma nota de 0 a 100, dividida em defesa, ataque e
 equilíbrio, e explica cada ponto perdido: uma fraqueza que vários membros
@@ -116,8 +119,6 @@ Ela mostra o que o Tera de cada membro mudaria e sugere ajustes: golpes que
 o time já aprende e formas que fecham os buracos, começando pelas que você
 já tem.
 
-<br clear="left">
-
 ### E mais
 
 - **Espécimes:** o inventário de tudo o que você tem, com filtros
@@ -125,8 +126,12 @@ já tem.
   que está **Fora do HOME**.
 - **Treinadores e saves:** os seus OTs e os saves de cada jogo. Eles dizem
   onde cada forma pode ser caçada e quais métodos valem.
+- **Pokédex:** todas as espécies, na ordem nacional, por geração ou pela
+  pokédex de cada jogo, com filtros por tipo e pelo que falta. A página da
+  espécie mostra todas as formas e quais você já registrou.
 - **Shiny locks:** as formas sem shiny, ou só por distribuição, ficam
-  marcadas. Você pode cadastrar outras.
+  marcadas, e uma forma travada não pode ser cadastrada como shiny. Você
+  pode cadastrar outras.
 
 <sub>Os prints usam dados de exemplo inventados.</sub>
 
@@ -150,7 +155,8 @@ app instalado guarda os dados separados do Safari.
 barra de endereço.
 
 Quando sai uma versão nova, o app oferece o botão **Recarregar**. O idioma
-segue o do aparelho; para trocar, use **Ajustes → Idioma**.
+segue o do aparelho; para trocar, use **Ajustes → Idioma** (no
+celular, Ajustes é a engrenagem no topo).
 
 ## Seus dados são seus
 
