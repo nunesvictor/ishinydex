@@ -17,7 +17,7 @@ As ideias ainda sem versão ficam no [backlog](backlog.md), de onde escolhemos o
 
 | Versão | Status | Plano |
 | --- | --- | --- |
-| v2.30.0 | planejada em 2026-12-19 (lote de catálogo: espécime volta ao HOME com outra forma, validação de Pokébola pelo jogo de origem, encontro único por save marcado como usado, schema 10, e aviso de shiny lock na edição em lote) | [v2.30.0.md](v2.30.0.md) |
+| v2.30.0 | implementada em 2026-12-22, aguardando a release (lote de catálogo: espécime volta ao HOME com outra forma, validação de Pokébola pelo jogo de origem, encontro único por save marcado como usado, schema 10, e aviso de shiny lock na edição em lote; correção da contagem digitada da chain) | [v2.30.0.md](v2.30.0.md) |
 | v2.29.0 | lançado em 2026-12-16 (Pokédex de consulta, com Ajustes no topo e a barra em nova ordem; últimas adições de cada PersonalDex, schema 9; cadastro sem shiny de forma shiny locked; categoria do app nativo; correção do sync), aguardando o teste no iPhone | [v2.29.0.md](v2.29.0.md) |
 | v2.28.0 | lançado em 2026-11-29 (app nativo: catálogo e golpes embarcados no `.ipa`, a aba Times sem download; sprites que falharam tentam de novo ao voltar ao app), confirmado no iPhone em 2026-12-10 | [v2.28.0.md](v2.28.0.md) |
 | v2.27.2 | lançado em 2026-11-27 (a Pokébola do sprite que não carregou também aparece nas casas registradas), confirmado no iPhone | [v2.27.2.md](v2.27.2.md) |
