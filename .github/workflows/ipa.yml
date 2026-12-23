@@ -40,7 +40,9 @@ env:
 jobs:
   ipa:
     name: Build iOS sem assinatura
-    runs-on: macos-latest
+    # Intel: a fila do macOS arm64 do GitHub cancelou o job várias vezes
+    # sem pegar runner ("capacity constraints", v2.30.0, dez/2026).
+    runs-on: macos-15-intel
     timeout-minutes: 40
     env:
       TAG: ${{ inputs.tag || github.ref_name }}
