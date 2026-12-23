@@ -17,6 +17,7 @@ As ideias ainda sem versão ficam no [backlog](backlog.md), de onde escolhemos o
 
 | Versão | Status | Plano |
 | --- | --- | --- |
+| v2.31.3 | patch: ícone de fundo claro no app instalado, diferente do atalho | [v2.31.3.md](v2.31.3.md) |
 | v2.31.2 | hotfix: modo foco com encontros na cadeia e só a próxima marca | [v2.31.2.md](v2.31.2.md) |
 | v2.31.1 | hotfix: modo foco com número grande, +1 largo, sinal do toque e a tela acesa pedida de novo ao voltar ao app | [v2.31.1.md](v2.31.1.md) |
 | v2.31.0 | lançado em 2026-12-23, aguardando o teste no iPhone (modo foco da caçada com a tela acesa e o ritmo da sessão) | [v2.31.0.md](v2.31.0.md) |
