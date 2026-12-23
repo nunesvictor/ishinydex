@@ -17,6 +17,7 @@ As ideias ainda sem versão ficam no [backlog](backlog.md), de onde escolhemos o
 
 | Versão | Status | Plano |
 | --- | --- | --- |
+| v2.31.1 | hotfix: modo foco com número grande, +1 largo, sinal do toque e a tela acesa pedida de novo ao voltar ao app | [v2.31.1.md](v2.31.1.md) |
 | v2.31.0 | lançado em 2026-12-23, aguardando o teste no iPhone (modo foco da caçada com a tela acesa e o ritmo da sessão) | [v2.31.0.md](v2.31.0.md) |
 | v2.30.0 | lançado em 2026-12-22, sem `.ipa` (o da v2.31.0 o inclui) (lote de catálogo: espécime volta ao HOME com outra forma, validação de Pokébola pelo jogo de origem, encontro único por save marcado como usado, schema 10, e aviso de shiny lock na edição em lote; correção da contagem digitada da chain) | [v2.30.0.md](v2.30.0.md) |
 | v2.29.0 | lançado em 2026-12-16 (Pokédex de consulta, com Ajustes no topo e a barra em nova ordem; últimas adições de cada PersonalDex, schema 9; cadastro sem shiny de forma shiny locked; categoria do app nativo; correção do sync), aguardando o teste no iPhone | [v2.29.0.md](v2.29.0.md) |
