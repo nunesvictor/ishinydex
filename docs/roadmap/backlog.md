@@ -4,6 +4,8 @@ Tudo que queremos fazer e ainda não tem versão. Cada item tem uma issue na mil
 
 Ideia nova entra aqui primeiro, com uma issue curta (o quê e por quê). Mock, detalhes e estimativa ficam para quando ela for escolhida; ideia já planejada guarda o plano em `ideias/`.
 
+> **Para a próxima versão (decisão do usuário, 2026-12-24):** ao planejar a próxima versão, entram as ideias pedidas em 2026-12-24: [frontend#473](https://github.com/nunesvictor/ishinydex-frontend/issues/473), [frontend#474](https://github.com/nunesvictor/ishinydex-frontend/issues/474), [frontend#475](https://github.com/nunesvictor/ishinydex-frontend/issues/475), [frontend#477](https://github.com/nunesvictor/ishinydex-frontend/issues/477) e [backend#153](https://github.com/nunesvictor/ishinydex-backend/issues/153) → [frontend#476](https://github.com/nunesvictor/ishinydex-frontend/issues/476). Lembrar o usuário ao começar o plano.
+
 ## Interface
 | Ideia | Issue | Notas |
 | --- | --- | --- |
@@ -14,6 +16,7 @@ Ideia nova entra aqui primeiro, com uma issue curta (o quê e por quê). Mock, d
 | Modo foco: intervalo opcional no +1 contra toque duplo | [frontend#473](https://github.com/nunesvictor/ishinydex-frontend/issues/473) | Pedido em 2026-12-24. Uma opção no modo foco bloqueia o +1 por um instante depois de cada toque, com um progresso até desbloquear. Mock antes. |
 | Modo foco com o celular deitado | [frontend#474](https://github.com/nunesvictor/ishinydex-frontend/issues/474) | Pedido em 2026-12-24 (ficou fora da v2.31.0). Número e odds de um lado, botões do outro, sem rolar. Mock com o pior caso (667×375). |
 | Formas caçadas e não depositadas fora de "faltando" | [frontend#475](https://github.com/nunesvictor/ishinydex-frontend/issues/475) | Pedido em 2026-12-24. Opção de esconder em "faltando" as registradas e não depositadas e, no "Encontrei!", oferecer depositar na hora. Mock antes. |
+| Ritmo do modo foco com os encontros que faltam até a próxima marca | [frontend#477](https://github.com/nunesvictor/ishinydex-frontend/issues/477) | Pedido em 2026-12-24. Mostrar "até 1×: 259 encontros · 4 h 15", para conferir a conta com as odds atuais. O `nextOddsMarks` já calcula os encontros. |
 
 ## Dados e catálogo
 | Ideia | Issue | Notas |
