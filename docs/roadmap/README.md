@@ -17,7 +17,8 @@ As ideias ainda sem versão ficam no [backlog](backlog.md), de onde escolhemos o
 
 | Versão | Status | Plano |
 | --- | --- | --- |
-| v2.31.4 | hotfix: ritmo do modo foco sem o tempo fora do app e as pausas longas | [v2.31.4.md](v2.31.4.md) |
+| v2.32.0 | modo foco v4: sprite grande que alterna com o normal, detalhes num toque, painel de duas linhas com os encontros que faltam e o intervalo opcional no +1 | [v2.32.0.md](v2.32.0.md) |
+| v2.31.4 | lançado em 2026-12-24 (hotfix: ritmo do modo foco sem o tempo fora do app e as pausas longas) | [v2.31.4.md](v2.31.4.md) |
 | v2.31.3 | patch: ícone de fundo claro no app instalado, diferente do atalho | [v2.31.3.md](v2.31.3.md) |
 | v2.31.2 | hotfix: modo foco com encontros na cadeia e só a próxima marca | [v2.31.2.md](v2.31.2.md) |
 | v2.31.1 | hotfix: modo foco com número grande, +1 largo, sinal do toque e a tela acesa pedida de novo ao voltar ao app | [v2.31.1.md](v2.31.1.md) |
