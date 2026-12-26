@@ -4,7 +4,7 @@ Tudo que queremos fazer e ainda não tem versão. Cada item tem uma issue na mil
 
 Ideia nova entra aqui primeiro, com uma issue curta (o quê e por quê). Mock, detalhes e estimativa ficam para quando ela for escolhida; ideia já planejada guarda o plano em `ideias/`.
 
-> **Para a próxima versão (decisão do usuário, 2026-12-24):** do pedido de 2026-12-24, o modo foco saiu na [v2.32.0](v2.32.0.md) (#473, #477, #478; o modo deitado, #474, foi deixado de lado). Ainda entram na próxima versão: [frontend#475](https://github.com/nunesvictor/ishinydex-frontend/issues/475) e [backend#153](https://github.com/nunesvictor/ishinydex-backend/issues/153) → [frontend#476](https://github.com/nunesvictor/ishinydex-frontend/issues/476). Lembrar o usuário ao começar o plano.
+> **Para a próxima versão (decisão do usuário, 2026-12-24):** do pedido de 2026-12-24, o modo foco saiu na [v2.32.0](v2.32.0.md) (#473, #477, #478; o modo deitado, #474, foi deixado de lado). A #475 saiu na [v2.33.0](v2.33.0.md). Ainda entra numa próxima versão: [backend#153](https://github.com/nunesvictor/ishinydex-backend/issues/153) → [frontend#476](https://github.com/nunesvictor/ishinydex-frontend/issues/476). Lembrar o usuário ao começar o plano.
 
 ## Interface
 | Ideia | Issue | Notas |
@@ -13,7 +13,6 @@ Ideia nova entra aqui primeiro, com uma issue curta (o quê e por quê). Mock, d
 | Topo do app numa cor fixa nos dois temas | [frontend#290](https://github.com/nunesvictor/ishinydex-frontend/issues/290) | **Testado e desfeito na v2.13.0** (betas 1 a 4): o PWA do iPhone não deixa o app controlar a barra de status, que segue o tema da hora em que o app abre. Só reabrir se o iOS passar a respeitar a `theme-color` ou o `black-translucent`. |
 | Tema Pokébola (paleta A) | [frontend#244](https://github.com/nunesvictor/ishinydex-frontend/issues/244) | **Sem previsão** (usuário, 2026-10-25: desmotivado depois do teste do topo grafite, #290). **Depois de #162** (identidade C como padrão na v2.12.0, com a paleta como dado). Vermelho como cor principal e amarelo nos destaques. A escolha da paleta entra na tela Ajustes → Aparência, que chega na v2.17.0 com o modo claro, escuro ou automático ([frontend#273](https://github.com/nunesvictor/ishinydex-frontend/issues/273)); o theme-color acompanha no boot. Mock pronto no canvas. |
 | Tema Logo (paleta B) | [frontend#245](https://github.com/nunesvictor/ishinydex-frontend/issues/245) | **Sem previsão**, como a #244. **Depois de #162.** Azul e amarelo da logo, barra superior amarela (pede cor própria da barra na paleta). Mesma escolha de tema da #244; quem sair primeiro leva a tela. Mock pronto no canvas. |
-| Formas caçadas e não depositadas fora de "faltando" | [frontend#475](https://github.com/nunesvictor/ishinydex-frontend/issues/475) | Pedido em 2026-12-24. Opção de esconder em "faltando" as registradas e não depositadas e, no "Encontrei!", oferecer depositar na hora. Mock antes. |
 
 ## Dados e catálogo
 | Ideia | Issue | Notas |
