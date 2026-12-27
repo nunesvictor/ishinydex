@@ -17,7 +17,8 @@ As ideias ainda sem versão ficam no [backlog](backlog.md), de onde escolhemos o
 
 | Versão | Status | Plano |
 | --- | --- | --- |
-| v2.33.2 | patch: ⓘ na linha do nome no modo foco, sem objetivo | [v2.33.2.md](v2.33.2.md) |
+| v2.33.3 | patch: Cherish Ball em Legends: Arceus e caçados sem depósito com a casa ocupada | [v2.33.3.md](v2.33.3.md) |
+| v2.33.2 | lançado em 2026-12-26 (patch): ⓘ na linha do nome no modo foco, sem objetivo | [v2.33.2.md](v2.33.2.md) |
 | v2.33.1 | lançado em 2026-12-26 (patch): menu do modo foco se destaca do sprite no tema escuro | [v2.33.1.md](v2.33.1.md) |
 | v2.33.0 | lançado em 2026-12-26: caçados sem depósito saem da Faltam, com o aviso para depositar e a oferta no "Encontrei!" | [v2.33.0.md](v2.33.0.md) |
 | v2.32.0 | lançado em 2026-12-25: modo foco v4: sprite grande que alterna com o normal, detalhes num toque, painel de duas linhas com os encontros que faltam e o intervalo opcional no +1 | [v2.32.0.md](v2.32.0.md) |
