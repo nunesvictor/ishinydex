@@ -1,0 +1,36 @@
+{
+  "name": "iShinyDex",
+  "identifier": "dev.nunesvictor.ishinydex.source",
+  "subtitle": "O app do iShinyDex para instalar por sideload.",
+  "iconURL": "https://raw.githubusercontent.com/nunesvictor/ishinydex-frontend/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+  "website": "https://github.com/nunesvictor/ishinydex",
+  "tintColor": "#C62828",
+  "apps": [
+    {
+      "name": "iShinyDex",
+      "bundleIdentifier": "dev.nunesvictor.ishinydex",
+      "developerName": "Victor Nunes",
+      "subtitle": "PersonalDex e caçadas de shiny.",
+      "localizedDescription": "Controle da PersonalDex e das caçadas de shiny, com os dados no aparelho e sync opcional pelo Dropbox.",
+      "iconURL": "https://raw.githubusercontent.com/nunesvictor/ishinydex-frontend/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#C62828",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.33.6",
+          "date": "2026-12-29T07:42:24Z",
+          "localizedDescription": "Notas da versão: https://github.com/nunesvictor/ishinydex/releases/tag/v2.33.6",
+          "downloadURL": "https://github.com/nunesvictor/ishinydex/releases/download/v2.33.6/ishinydex-v2.33.6-ios.ipa",
+          "size": 11138515,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
