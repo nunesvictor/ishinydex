@@ -16,6 +16,10 @@
 # próprio GitHub Pages pelo CATALOG_URL, que fica por isso. O sync do Dropbox
 # usa a mesma App key do Pages (a variável DROPBOX_APP_KEY); no nativo, o
 # login termina colando o código que o Dropbox mostra (frontend#420).
+#
+# Depois de anexar o .ipa, atualiza a fonte (AltSource) que o BariStore lê
+# para oferecer a atualização (#335): o altsource.json do branch altsource,
+# servido em https://raw.githubusercontent.com/<dono>/<repositório>/altsource/altsource.json.
 name: iOS (.ipa)
 
 on:
@@ -127,3 +131,37 @@ jobs:
           done
           echo "::error::A release $TAG não existe: rode o tool/release.py e gere o .ipa à mão."
           exit 1
+
+      # A fonte do BariStore (#335), só depois do .ipa estar na release:
+      # assim ela nunca aponta para um arquivo que ainda não existe. Fica num
+      # branch próprio, fora da main protegida. Uma tag anterior ao #335 (sem
+      # o script) não mexe na fonte.
+      - name: Atualizar a fonte do BariStore
+        run: |
+          if [[ ! -f tool/altsource.py ]]; then
+            echo "Tag sem o tool/altsource.py (antes do #335): a fonte fica como está."
+            exit 0
+          fi
+          ipa="ishinydex-$TAG-ios.ipa"
+          url="https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/$ipa"
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code origin refs/heads/altsource >/dev/null; then
+            git fetch --depth 1 origin altsource
+            git worktree add --detach "$RUNNER_TEMP/altsource" FETCH_HEAD
+          else
+            git worktree add --detach "$RUNNER_TEMP/altsource"
+            git -C "$RUNNER_TEMP/altsource" checkout --orphan altsource-new
+            git -C "$RUNNER_TEMP/altsource" rm -rfq .
+          fi
+          python3 tool/altsource.py --tag "$TAG" --ipa "$ipa" --url "$url" \
+            --previous "$RUNNER_TEMP/altsource/altsource.json" \
+            --out "$RUNNER_TEMP/altsource/altsource.json"
+          cd "$RUNNER_TEMP/altsource"
+          git add altsource.json
+          if git diff --cached --quiet; then
+            echo "A fonte já tem esta versão."
+            exit 0
+          fi
+          git commit -qm "Fonte do BariStore: $TAG"
+          git push origin HEAD:refs/heads/altsource

@@ -107,6 +107,19 @@ Dropbox termina colando o código que ele mostra (frontend#420). Para gerar de
 novo o `.ipa` de uma tag já publicada: **Actions → iOS (.ipa) → Run
 workflow**, com a tag.
 
+Depois de anexar o `.ipa`, o mesmo workflow atualiza a **fonte do BariStore**
+(#335): o `altsource.json`, no formato do AltStore, que o `tool/altsource.py`
+monta com as versões (a mais nova primeiro) e o link de cada `.ipa`. Ela fica
+no branch `altsource`, fora da `main`, num endereço fixo:
+
+```
+https://raw.githubusercontent.com/nunesvictor/ishinydex/altsource/altsource.json
+```
+
+No BariStore: **Opções › Sources**, adicionar esse endereço e instalar o
+iShinyDex pela fonte. A partir daí, cada release aparece nas atualizações do
+BariStore. Um app instalado por link direto não tem fonte e não é atualizado.
+
 ## Atualizar os submodules
 
 O Dependabot abre os PRs toda semana. Para fazer à mão:
