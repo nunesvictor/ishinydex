@@ -17,7 +17,8 @@ As ideias ainda sem versão ficam no [backlog](backlog.md), de onde escolhemos o
 
 | Versão | Status | Plano |
 | --- | --- | --- |
-| v2.33.5 | hotfix: o ✓ do teclado do iPhone termina a edição da contagem | [v2.33.5.md](v2.33.5.md) |
+| v2.33.6 | patch: a fonte do BariStore para atualizar o `.ipa` | [v2.33.6.md](v2.33.6.md) |
+| v2.33.5 | lançado em 2026-12-28 (hotfix): o ✓ do teclado do iPhone termina a edição da contagem | [v2.33.5.md](v2.33.5.md) |
 | v2.33.4 | lançado em 2026-12-28 (hotfix): a unidade gigante ao editar o número no modo foco | [v2.33.4.md](v2.33.4.md) |
 | v2.33.3 | lançado em 2026-12-27 (patch): Cherish Ball em Legends: Arceus e caçados sem depósito com a casa ocupada | [v2.33.3.md](v2.33.3.md) |
 | v2.33.2 | lançado em 2026-12-26 (patch): ⓘ na linha do nome no modo foco, sem objetivo | [v2.33.2.md](v2.33.2.md) |
