@@ -18,6 +18,7 @@ struct ContentView: View {
             Text(Shared.groupOK ? "App Group: OK" : "App Group: FALHOU")
                 .font(.headline)
                 .foregroundStyle(Shared.groupOK ? .green : .red)
+            Text(Shared.group).font(.caption).foregroundStyle(.secondary)
             Text("\(count)").font(.system(size: 72, weight: .bold))
             Button("+1") { set(count + 1) }
                 .buttonStyle(.borderedProminent)
