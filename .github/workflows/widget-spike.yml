@@ -1,0 +1,79 @@
+# Teste de viabilidade do widget (#340, frontend#485). Compila o app mínimo
+# de tool/widget-spike (um app e uma extensão de widget com App Group) e
+# anexa o .ipa à pré-release widget-spike, fora das versões, para instalar
+# pelo BariStore. Só roda no branch do teste, que não vai para a main.
+name: Teste do widget (.ipa)
+
+on:
+  push:
+    branches: ["340-widget-spike"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: widget-spike
+  cancel-in-progress: true
+
+jobs:
+  ipa:
+    name: Build do app de teste
+    # Intel, como o ipa.yml: a fila arm64 cancelou jobs por falta de runner.
+    runs-on: macos-15-intel
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: tool/widget-spike
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Gerar o projeto (XcodeGen)
+        run: |
+          brew install xcodegen
+          xcodegen generate
+          xcodebuild -version
+
+      - name: Build sem assinatura
+        run: |
+          xcodebuild -project WidgetSpike.xcodeproj -target WidgetSpike \
+            -configuration Release -sdk iphoneos SYMROOT="$PWD/build" \
+            CODE_SIGNING_ALLOWED=NO build
+          ls build/Release-iphoneos/WidgetSpike.app/PlugIns
+
+      # O BariStore registra os App Groups com que o app chega assinado: uma
+      # assinatura ad hoc (sem certificado) embute as permissões. Ele assina
+      # de novo na instalação. A extensão primeiro, o app por último.
+      - name: Embutir as permissões
+        run: |
+          app=build/Release-iphoneos/WidgetSpike.app
+          codesign --force --sign - --entitlements Widget/Widget.entitlements "$app/PlugIns/SpikeWidget.appex"
+          codesign --force --sign - --entitlements App/App.entitlements "$app"
+          codesign -d --entitlements - "$app/PlugIns/SpikeWidget.appex"
+          codesign -d --entitlements - "$app"
+
+      - name: Empacotar .ipa
+        run: |
+          mkdir -p Payload
+          cp -R build/Release-iphoneos/WidgetSpike.app Payload/
+          zip -qry widget-spike.ipa Payload
+          ls -l widget-spike.ipa
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: widget-spike-ipa
+          path: tool/widget-spike/widget-spike.ipa
+          retention-days: 30
+
+      # Uma pré-release própria, que não vira a "latest" e não é uma v*.
+      - name: Anexar à pré-release widget-spike
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          if ! gh release view widget-spike >/dev/null 2>&1; then
+            gh release create widget-spike --prerelease --latest=false \
+              --target "$GITHUB_SHA" --title "Teste do widget (#340)" \
+              --notes "App mínimo para testar o widget e o App Group pelo BariStore (#340, frontend#485). Não é uma versão do iShinyDex."
+          fi
+          gh release upload widget-spike widget-spike.ipa --clobber

@@ -1,0 +1,9 @@
+# Gerados pelo XcodeGen e pelo build.
+*.xcodeproj/
+App/Info.plist
+App/App.entitlements
+Widget/Info.plist
+Widget/Widget.entitlements
+build/
+Payload/
+*.ipa
