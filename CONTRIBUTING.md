@@ -129,11 +129,10 @@ BrewDex).
 Se as ações do app (o "+1 na caçada" e as outras, frontend#494) não
 aparecerem no **app Atalhos** depois de instalar ou atualizar, **reinicie o
 iPhone**: só então o iOS as cadastrou (#342; confirmado no aparelho com a
-v2.34.0). As frases do
-próprio app na Siri ("Mais um no iShinyDex") não funcionam com o app
-instalado pelo BariStore, que troca o identificador dele (frontend#503).
-Para usar pela Siri, crie no app Atalhos um atalho com a ação e um nome
-próprio (por exemplo, "Mais um na caçada"), e diga esse nome.
+v2.34.0). As frases do próprio app na Siri ("Mais um no iShinyDex") não
+funcionam com o app instalado pelo BariStore, que troca o identificador dele
+(frontend#503). Para usar pela Siri, crie no app Atalhos um atalho com a ação
+e um nome próprio (por exemplo, "Mais um na caçada"), e diga esse nome.
 
 ## Atualizar os submodules
 
