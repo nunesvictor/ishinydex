@@ -17,7 +17,7 @@ As ideias ainda sem versão ficam no [backlog](backlog.md), de onde escolhemos o
 
 | Versão | Status | Plano |
 | --- | --- | --- |
-| v2.36.0 | planejada: registro das sessões da caçada com resumo no fim, e o passo do +1 | [v2.36.0.md](v2.36.0.md) |
+| v2.36.0 | em release: registro das sessões da caçada com resumo no fim, e o passo do +1 | [v2.36.0.md](v2.36.0.md) |
 | v2.35.0 | lançada em 2026-12-30: widget das caçadas, login do Dropbox voltando ao app e "Abrir com"/Arquivos (app nativo) | [v2.35.0.md](v2.35.0.md) |
 | v2.34.0 | lançada em 2026-12-29: +1 pelos Atalhos, Siri e Botão de Ação, e ações rápidas no ícone (app nativo) | [v2.34.0.md](v2.34.0.md) |
 | v2.33.6 | lançado em 2026-12-29 (patch): a fonte do BariStore para atualizar o `.ipa` | [v2.33.6.md](v2.33.6.md) |
