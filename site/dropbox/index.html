@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>iShinyDex · Dropbox</title>
+  <!-- Ponte do login do Dropbox no app nativo (ishinydex-frontend#421). O
+       Dropbox só volta para um endereço HTTPS registrado no painel do app;
+       esta página repassa o que ele mandou (?code=…&state=…, ou ?error=…)
+       para o esquema do app, ishinydex://dropbox. A janela de login do iOS
+       (ASWebAuthenticationSession) fecha nesse esquema e entrega tudo ao
+       app. Endereço relativo ao site: vale para qualquer cópia do projeto,
+       e o build do .ipa monta o mesmo endereço a partir do repositório. -->
+  <style>
+    :root { color-scheme: light dark; font: 16px/1.5 system-ui, -apple-system, sans-serif; }
+    body { margin: 0; padding: max(24px, env(safe-area-inset-top)) 24px 24px; max-width: 480px; margin-inline: auto; }
+    h1 { font-size: 20px; margin: 0 0 8px; }
+    p { margin: 0 0 8px; }
+  </style>
+</head>
+<body>
+  <h1>Voltando ao iShinyDex…</h1>
+  <p>Se o app não abrir sozinho, volte a ele e tente conectar de novo.</p>
+  <p lang="en">Returning to iShinyDex… If the app doesn't open, go back to it and try connecting again.</p>
+  <script>
+    location.replace('ishinydex://dropbox' + location.search);
+  </script>
+</body>
+</html>
