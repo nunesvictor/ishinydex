@@ -114,6 +114,20 @@ jobs:
           ls -l "$assets"
           test -s "$assets/catalog.json"
 
+      # As permissões do App Group (frontend#485): o widget divide a cópia
+      # das caçadas com o app, e o BariStore só registra o grupo que o app
+      # traz assinado. Uma assinatura ad hoc (sem certificado) as embute; o
+      # BariStore assina de novo na instalação. Uma tag anterior ao widget
+      # sai sem assinatura, como antes.
+      - name: Embutir as permissões
+        working-directory: frontend
+        run: |
+          if [[ ! -f tool/ios_sign_adhoc.sh ]]; then
+            echo "Frontend sem o widget (antes do #485): sem permissões."
+            exit 0
+          fi
+          bash tool/ios_sign_adhoc.sh build/ios/iphoneos/Runner.app
+
       # Um .ipa é só um zip com o Runner.app dentro de uma pasta Payload/.
       - name: Empacotar .ipa
         run: |
