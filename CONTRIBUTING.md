@@ -120,6 +120,12 @@ No BariStore: **Opções › Sources**, adicionar esse endereço e instalar o
 iShinyDex pela fonte. A partir daí, cada release aparece nas atualizações do
 BariStore. Um app instalado por link direto não tem fonte e não é atualizado.
 
+Para passar um app já instalado por link para a fonte, instale pela fonte
+**por cima**, sem remover o app (remover apaga os dados dele). Depois, o
+iPhone pede para permitir de novo o app do desenvolvedor: **Ajustes › Geral ›
+VPN e Gerenciamento de Dispositivos** (#337; confirmado no aparelho com o
+BrewDex).
+
 ## Atualizar os submodules
 
 O Dependabot abre os PRs toda semana. Para fazer à mão:
