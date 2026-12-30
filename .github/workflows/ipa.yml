@@ -15,7 +15,9 @@
 # pasta assets/catalog/ no pubspec) sai como antes, baixando o catálogo do
 # próprio GitHub Pages pelo CATALOG_URL, que fica por isso. O sync do Dropbox
 # usa a mesma App key do Pages (a variável DROPBOX_APP_KEY); no nativo, o
-# login termina colando o código que o Dropbox mostra (frontend#420).
+# login volta ao app pela página de ponte site/dropbox/ (frontend#421), cujo
+# endereço vai no DROPBOX_REDIRECT_URL; colar o código (frontend#420) fica
+# de reserva.
 #
 # Depois de anexar o .ipa, atualiza a fonte (AltSource) que o BariStore lê
 # para oferecer a atualização (#335): o altsource.json do branch altsource,
@@ -89,6 +91,9 @@ jobs:
           CATALOG_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/catalog/catalog.json
           # Variável do repositório (pública); vazia, o app sai sem sync.
           DROPBOX_APP_KEY: ${{ vars.DROPBOX_APP_KEY }}
+          # A página de ponte do login do Dropbox no Pages (frontend#421),
+          # registrada no painel do app do Dropbox.
+          DROPBOX_REDIRECT_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/dropbox/
         run: |
           flutter pub get
           dart run build_runner build -d
@@ -97,7 +102,8 @@ jobs:
             --dart-define=CATALOG_URL="$CATALOG_URL" \
             --dart-define=EMBEDDED_CATALOG="$EMBEDDED_CATALOG" \
             --dart-define=APP_VERSION="$TAG" \
-            --dart-define=DROPBOX_APP_KEY="${DROPBOX_APP_KEY:-}"
+            --dart-define=DROPBOX_APP_KEY="${DROPBOX_APP_KEY:-}" \
+            --dart-define=DROPBOX_REDIRECT_URL="$DROPBOX_REDIRECT_URL"
 
       # Confere que os arquivos entraram no app (os assets do Flutter ficam
       # no App.framework).

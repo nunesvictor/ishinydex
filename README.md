@@ -223,7 +223,9 @@ devices, and your copy never talks to this one.
       and `account_info.read` and click **Submit**.
    3. In **Settings → OAuth 2 → Redirect URIs**, add the exact address of
       your copy, with the trailing slash
-      (`https://<your-user>.github.io/<repository-name>/`).
+      (`https://<your-user>.github.io/<repository-name>/`). For the native
+      iPhone app (`.ipa`), add the login bridge page too:
+      `https://<your-user>.github.io/<repository-name>/dropbox/`.
    4. Copy the **App key** (it's public; the *App secret* isn't used) and
       save it in the fork under **Settings → Secrets and variables →
       Actions → Variables**, named `DROPBOX_APP_KEY`.
