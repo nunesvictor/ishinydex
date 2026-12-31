@@ -17,6 +17,7 @@ As ideias ainda sem versão ficam no [backlog](backlog.md), de onde escolhemos o
 
 | Versão | Status | Plano |
 | --- | --- | --- |
+| v2.37.0 | em release: caçadas pela última atividade, como o widget | [v2.37.0.md](v2.37.0.md) |
 | v2.36.0 | lançada em 2026-12-30: registro das sessões da caçada com resumo no fim, e o passo do +1 | [v2.36.0.md](v2.36.0.md) |
 | v2.35.0 | lançada em 2026-12-30: widget das caçadas, login do Dropbox voltando ao app e "Abrir com"/Arquivos (app nativo) | [v2.35.0.md](v2.35.0.md) |
 | v2.34.0 | lançada em 2026-12-29: +1 pelos Atalhos, Siri e Botão de Ação, e ações rápidas no ícone (app nativo) | [v2.34.0.md](v2.34.0.md) |
