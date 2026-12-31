@@ -18,6 +18,14 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.37.0",
+          "date": "2026-12-31T22:15:28Z",
+          "localizedDescription": "Notas da versão: https://github.com/nunesvictor/ishinydex/releases/tag/v2.37.0",
+          "downloadURL": "https://github.com/nunesvictor/ishinydex/releases/download/v2.37.0/ishinydex-v2.37.0-ios.ipa",
+          "size": 11414941,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.36.1",
           "date": "2026-12-31T05:03:44Z",
           "localizedDescription": "Notas da versão: https://github.com/nunesvictor/ishinydex/releases/tag/v2.36.1",
