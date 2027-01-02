@@ -28,5 +28,4 @@ Ideia nova entra aqui primeiro, com uma issue curta (o quê e por quê). Mock, d
 | Releases com binários: Linux, Windows, Android e macOS | [#50](https://github.com/nunesvictor/ishinydex/issues/50) | Ligado à meta do app nativo. |
 | Documentação técnica separada do README | [#49](https://github.com/nunesvictor/ishinydex/issues/49) | |
 | Conferir os dados do app instalado depois de ~7 dias sem uso (iOS) | [#83](https://github.com/nunesvictor/ishinydex/issues/83) | Verificação manual, não é código. |
-| App nativo: caçada aberta na tela bloqueada e na Dynamic Island | [frontend#496](https://github.com/nunesvictor/ishinydex-frontend/issues/496) | **4º.** Live Activity (`live_activities`), com atualização local. O teste da #485 passou (ishinydex#340); o widget entra na v2.35.0. |
 | App nativo: notificações locais das caçadas | [frontend#497](https://github.com/nunesvictor/ishinydex-frontend/issues/497) | **5º.** Fim do intervalo do +1, marcos da cadeia, caçada parada. `flutter_local_notifications`, sem push de servidor. |
