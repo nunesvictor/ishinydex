@@ -17,6 +17,7 @@ As ideias ainda sem versão ficam no [backlog](backlog.md), de onde escolhemos o
 
 | Versão | Status | Plano |
 | --- | --- | --- |
+| v2.38.0 | planejada: guia de caça por forma (métodos e locais, com a curadoria de todos os jogos), sync em segundo plano, busca pelo Spotlight e Live Activity (tela bloqueada e Dynamic Island) | [v2.38.0.md](v2.38.0.md) |
 | v2.37.0 | lançada em 2026-12-31 e testada no iPhone em 2027-01-02: caçadas pela última atividade, como o widget | [v2.37.0.md](v2.37.0.md) |
 | v2.36.0 | lançada em 2026-12-30 (registro das sessões da caçada com resumo no fim, e o passo do +1), com o patch v2.36.1 em 2026-12-31 (o widget reaproveita o modo foco aberto); testadas no iPhone em 2027-01-02 | [v2.36.0.md](v2.36.0.md) |
 | v2.35.0 | lançada em 2026-12-30: widget das caçadas, login do Dropbox voltando ao app e "Abrir com"/Arquivos (app nativo) | [v2.35.0.md](v2.35.0.md) |

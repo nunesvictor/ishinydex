@@ -4,7 +4,6 @@ Tudo que queremos fazer e ainda não tem versão. Cada item tem uma issue na mil
 
 Ideia nova entra aqui primeiro, com uma issue curta (o quê e por quê). Mock, detalhes e estimativa ficam para quando ela for escolhida; ideia já planejada guarda o plano em `ideias/`.
 
-> **Para a próxima versão (decisão do usuário, 2026-12-24):** do pedido de 2026-12-24, o modo foco saiu na [v2.32.0](v2.32.0.md) (#473, #477, #478; o modo deitado, #474, foi deixado de lado). A #475 saiu na [v2.33.0](v2.33.0.md). Ainda entra numa próxima versão: [backend#153](https://github.com/nunesvictor/ishinydex-backend/issues/153) → [frontend#476](https://github.com/nunesvictor/ishinydex-frontend/issues/476). Lembrar o usuário ao começar o plano.
 
 ## Interface
 | Ideia | Issue | Notas |
@@ -22,7 +21,6 @@ Ideia nova entra aqui primeiro, com uma issue curta (o quê e por quê). Mock, d
 | Histórico de transferências do espécime entre HOME e saves | [backend#65](https://github.com/nunesvictor/ishinydex-backend/issues/65) | Permitiria regras de "só ida" por espécime (ex.: FRLG). Inclui decidir a marca "Já visitou o Champions" depois da visita, como no HOME ([frontend#174](https://github.com/nunesvictor/ishinydex-frontend/issues/174)). |
 | Golpes do Legends: Z-A e os de ovo do SV, por curadoria | [backend#137](https://github.com/nunesvictor/ishinydex-backend/issues/137) | A PokéAPI não tem os golpes do Z-A e não tem previsão para eles ([pokeapi#1332](https://github.com/PokeAPI/pokeapi/issues/1332)); também faltam golpes de ovo do SV e golpes por tutor de Hisui. Decidido em 2026-10-30: um script nosso gera a curadoria a partir da Bulbapedia, conferida antes de entrar. O app não muda. Sem prazo: oferecer os dados num PR à PokéAPI, só depois de verificados e testados minuciosamente. |
 | Golpes do Move Reminder (modo `reminder`) e `api-data` atualizado | [backend#152](https://github.com/nunesvictor/ishinydex-backend/issues/152) | O `api-data` mais novo traz o modo `reminder`, que o `exportcatalog` recusa; por isso o workflow Catálogo ficou fixo no `447bd5c` (#150). Aceitar o modo no backend, dar um rótulo no app (aba Golpes) e atualizar o `API_DATA_SHA`. |
-| Locais e métodos de encontro por forma e jogo, e o guia de caça da forma | [backend#153](https://github.com/nunesvictor/ishinydex-backend/issues/153) → [frontend#476](https://github.com/nunesvictor/ishinydex-frontend/issues/476) | [Estimativa](ideias/metodos-por-forma.md) de 2026-12-30: 4 fases; métodos no catálogo (+10 a 15%), os locais em arquivo à parte. Pedido em 2026-12-24. Avaliar antes a cobertura da PokéAPI (`encounters`) nos jogos novos e o peso no `catalog.json`; as faltas, por curadoria, como a #137. O backend entra primeiro. |
 
 ## Plataforma e documentação
 | Ideia | Issue | Notas |
@@ -30,7 +28,4 @@ Ideia nova entra aqui primeiro, com uma issue curta (o quê e por quê). Mock, d
 | Releases com binários: Linux, Windows, Android e macOS | [#50](https://github.com/nunesvictor/ishinydex/issues/50) | Ligado à meta do app nativo. |
 | Documentação técnica separada do README | [#49](https://github.com/nunesvictor/ishinydex/issues/49) | |
 | Conferir os dados do app instalado depois de ~7 dias sem uso (iOS) | [#83](https://github.com/nunesvictor/ishinydex/issues/83) | Verificação manual, não é código. |
-| App nativo: caçada aberta na tela bloqueada e na Dynamic Island | [frontend#496](https://github.com/nunesvictor/ishinydex-frontend/issues/496) | **4º.** Live Activity (`live_activities`), com atualização local. O teste da #485 passou (ishinydex#340); o widget entra na v2.35.0. |
 | App nativo: notificações locais das caçadas | [frontend#497](https://github.com/nunesvictor/ishinydex-frontend/issues/497) | **5º.** Fim do intervalo do +1, marcos da cadeia, caçada parada. `flutter_local_notifications`, sem push de servidor. |
-| App nativo: sync do Dropbox em segundo plano | [frontend#500](https://github.com/nunesvictor/ishinydex-frontend/issues/500) | **8º**, extra sem garantia: o iOS decide quando roda (`BGTaskScheduler`). |
-| App nativo: buscar Pokémon pelo Spotlight | [frontend#501](https://github.com/nunesvictor/ishinydex-frontend/issues/501) | **9º.** Core Spotlight com as formas do catálogo, abrindo por link interno. |
